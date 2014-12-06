@@ -1,1 +1,1 @@
-Welcome to the kotnetcli wiki!
+You can find more information on kotnetcli by clicking on the topics on your right-hand side.
