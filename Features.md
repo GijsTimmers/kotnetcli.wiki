@@ -1,5 +1,3 @@
-## Features
-
 - Safety: we'll store your login settings safely in your operating
 system's keyring;
 - Speed: there is no need to draw the website elements, which makes the
