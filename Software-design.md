@@ -47,9 +47,11 @@ a pluggable visualisation system for everyones needs.
 
 ## A crash-course to extending `kotnetcli`
 
-This section sketches the actions needed to implement a common `kotnetcli` extension nice and fine. It is intended to help developers to avoid common pitfalls and to keep the code clean and uniform.
+This section sketches the actions needed to implement a common `kotnetcli` extension nice and fine. It is intended to help developers avoid common pitfalls and to keep the code clean and uniform.
 
 ### Writing a new `Communicator` class
+
+### Adding a new command line option
 
 ### Writing an input GUI
 
