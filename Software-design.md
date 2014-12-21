@@ -1,3 +1,5 @@
+*Dumping some work-in-progress thoughts; I'll continue working on it in February as I should have no time now :p*
+
 *work in progress: feel free to open an issue to discuss ideas / irregularities / enhancements*
 
 This page gives an overview of `kotnetcli`'s software design. It is meant as a crucial guideline for developers. The software design focuses on extensibility and elegance to help developers understand, extend and maintain the code.
