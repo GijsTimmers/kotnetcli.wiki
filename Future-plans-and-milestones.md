@@ -36,3 +36,4 @@ Version 3.0 is still mouldable. Feature requests are welcome here.
 - Multiple frontends: Android app, Gnome Shell indicator, dialog-based login menu, ...
 - Proper documentation
 - Cleaned up wiki, revised README.md
+- Removal of the `--dummy-login` and `--dummy-logout` flags
