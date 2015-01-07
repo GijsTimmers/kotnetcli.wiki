@@ -32,3 +32,4 @@ Version 3.0 is still mouldable. Feature requests are welcome here.
   - de
   - fr
   - nl
+- Aesthetically pleasing code: consistent spacing, importing, etc.
