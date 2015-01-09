@@ -36,4 +36,4 @@ Version 3.0 is still mouldable. Feature requests are welcome here.
 - Multiple frontends: Android app, Gnome Shell indicator, dialog-based login menu, ...
 - Proper documentation
 - Cleaned up wiki, revised README.md
-- Removal of the `--dummy-login` and `--dummy-logout` flags
+- Removal of the `--dummy-login` and `--dummy-logout` flags from the end-user `kotnetcli.py` frontend (through the use of a dummy testing frontend)
